@@ -611,3 +611,6 @@ This repo participates in the **Stellar Wave Program** on [Drips](https://drips.
 
 <!-- handsoff-issue-437 -->
 - #437: Make emergency check-in report the superseded release deadline
+
+<!-- handsoff-issue-439 -->
+- #439: Provide a read-only reason when release is unavailable
